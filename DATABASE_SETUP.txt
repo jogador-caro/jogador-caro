@@ -1,0 +1,25 @@
+CONFIGURAÇÃO DO BANCO DE DADOS SUPABASE
+
+Para que o app funcione corretamente, você precisa aplicar a migração SQL no seu banco de dados Supabase.
+
+PASSOS:
+
+1. Acesse o Supabase Dashboard: https://supabase.com/dashboard
+2. Selecione seu projeto
+3. Vá em "SQL Editor" no menu lateral
+4. Clique em "New query"
+5. Copie todo o conteúdo do arquivo: supabase/migrations/001_create_draws_tables.sql
+6. Cole no editor SQL
+7. Clique em "Run" para executar a migração
+
+VERIFICAÇÃO:
+
+Após executar, verifique se as tabelas foram criadas:
+- draws
+- draw_players
+
+Você pode fazer isso indo em "Table Editor" e verificando se as tabelas aparecem na lista.
+
+PRONTO!
+
+Agora seu banco está configurado e o app funcionará perfeitamente!
